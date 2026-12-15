@@ -1,0 +1,54 @@
+# CMake build trees
+/build*/
+/out/
+cmake-build-*/
+
+# CMake generated and local files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# STM32CubeMX / STM32CubeIDE generated state
+mx.scratch/
+.mxproject
+.settings/
+.project
+.cproject
+.core
+.metadata/
+
+# Firmware and debugging artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.srec
+*.axf
+*.d
+*.o
+*.a
+*.su
+*.crf
+*.dep
+*.elf.*
+
+# Editor and OS local files
+.vscode/*.code-workspace
+.vscode/.browse.VC.db*
+.history/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Crash dumps and logs
+core
+core.*
+*.log
