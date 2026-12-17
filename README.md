@@ -15,7 +15,6 @@ The firmware currently:
 - Toggles the on-board LED connected to **PA5** every 1,000 ms
 - Uses 115200 baud for the configured USART2 interface
 
-> The README describes the state of the repository at its latest commit. The configured `PC13` button and USART2 interface are not yet used by the application loop.
 
 ## Hardware
 
@@ -196,4 +195,4 @@ Before submitting a change, build it for both Debug and Release presets and veri
 
 ## License
 
-No project license file is currently included. The STM32 HAL/CMSIS components remain subject to their respective STM32 software licenses and copyright notices. Add a license to this repository before reusing or distributing the project in a way that requires explicit project-level licensing terms.
+mit license
