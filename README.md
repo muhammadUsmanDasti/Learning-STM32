@@ -4,7 +4,7 @@ A beginner-friendly STM32F103 firmware project built with STM32CubeMX, STM32 HAL
 
 ## Overview
 
-**Learning-STM32** demonstrates a generated CMake-based firmware workflow for the ST NUCLEO-F103RB development board. It includes the application code, startup files, STM32F1 HAL drivers, CMSIS headers, linker script, and a STM32CubeMX project configuration.
+**Learning-STM32** demonstrates a generated CMake-based firmware workflow for the ST NUCLEO-F103RB development board. It includes the application code, startup files, STM32F1 HAL drivers, CMSIS headers, linker script, and an STM32CubeMX project configuration.
 
 The firmware currently:
 
@@ -57,21 +57,21 @@ This toggles PA5 once per second. `HAL_Delay` uses a blocking delay and is suita
 ```text
 .
 ├── Core/
-│   ├── Inc/                 # Application and HAL configuration headers
-│   └── Src/                 # Application, startup support, and interrupt sources
+│   ├── Inc/                  # Application and HAL configuration headers
+│   └── Src/                  # Application, startup support, and interrupt sources
 ├── Drivers/
-│   ├── CMSIS/               # ARM CMSIS and STM32F1 device definitions
-│   └── STM32F1xx_HAL_Driver/# STM32 HAL implementation
+│   ├── CMSIS/                # ARM CMSIS and STM32F1 device definitions
+│   └── STM32F1xx_HAL_Driver/ # STM32 HAL implementation
 ├── cmake/
 │   ├── gcc-arm-none-eabi.cmake
 │   ├── starm-clang.cmake
-│   └── stm32cubemx/         # Generated CubeMX CMake source configuration
-├── .vscode/settings.json    # VS Code CMake integration settings
-├── CMakeLists.txt           # Top-level CMake project
-├── CMakePresets.json        # Debug and Release build presets
-├── STM32F103xx_FLASH.ld     # Flash and SRAM linker script
-├── startup_stm32f103xb.s    # Cortex-M startup assembly
-└── neucleo_LED.ioc          # STM32CubeMX board configuration
+│   └── stm32cubemx/          # Generated CubeMX CMake source configuration
+├── .vscode/settings.json     # VS Code CMake integration settings
+├── CMakeLists.txt            # Top-level CMake project
+├── CMakePresets.json         # Debug and Release build presets
+├── STM32F103xx_FLASH.ld      # Flash and SRAM linker script
+├── startup_stm32f103xb.s     # Cortex-M startup assembly
+└── neucleo_LED.ioc           # STM32CubeMX board configuration
 ```
 
 ## Prerequisites
