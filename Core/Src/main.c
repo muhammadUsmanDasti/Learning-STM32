@@ -97,9 +97,16 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+    
+    if(HAL_GPIO_ReadPin(MYBUTTON_GPIO_Port, MYBUTTON_Pin) == GPIO_PIN_RESET) {
+      HAL_GPIO_WritePin(MYLED_GPIO_Port, MYLED_Pin, GPIO_PIN_RESET);
+    }
+    else {
+      HAL_GPIO_WritePin(MYLED_GPIO_Port, MYLED_Pin, GPIO_PIN_SET);
+    }
+    
+    
 
-    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
-    HAL_Delay(1000);
 
     /* USER CODE END WHILE */
 
@@ -107,7 +114,6 @@ int main(void)
   }
   /* USER CODE END 3 */
 }
-
 /**
   * @brief System Clock Configuration
   * @retval None
